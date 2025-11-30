@@ -1,0 +1,52 @@
+# Personal Files - Exclude from Distribution
+Reference/
+Daily-Log.md
+HOME.md
+
+# Obsidian User Settings
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Personal Notes (keep structure, exclude personal content)
+Notes/*
+!Notes/Troubleshooting/
+!Notes/.gitkeep
+
+# Lab Environment (optional - users create their own)
+Ansible-Lab/
+ansible-book/
+
+# Audit/Development Files
+*AUDIT*.md
+*RESTRUCTURE*.md
+BEFORE-AFTER.md
+POST-MANUAL-AUDIT.md
+COMPREHENSIVE*.md
+
+# Git
+.git/
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
